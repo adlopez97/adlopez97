@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Adrian Lopez 👋
 
-<!--
-**adlopez97/adlopez97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack Developer with experience in backend and frontend development using modern technologies.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend**
+- Java 21
+- Spring Boot
+- Microservices Architecture
+- PostgreSQL
+
+**Frontend**
+- Angular 18
+- TypeScript
+
+**DevOps**
+- Jenkins (CI/CD)
+- Git & GitHub
+
+## 💡 Currently Working On
+- Enterprise microservices development
+- Angular upgrade projects
+- Performance optimization and clean architecture
+
+## 📈 Goals 2026
+- Master distributed systems
+- Improve system design skills
+- Strengthen DevOps knowledge
